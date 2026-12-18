@@ -4,8 +4,8 @@
   <rect x="100" y="50" width="180" height="14" rx="3" fill="#2f81f7"/>
   <text x="288" y="62" fill="#888">143 commits (14.3%)</text>
   <text x="0" y="92" fill="#888">Shell</text>
-  <rect x="100" y="80" width="151" height="14" rx="3" fill="#2f81f7"/>
-  <text x="259" y="92" fill="#888">120 commits (12.0%)</text>
+  <rect x="100" y="80" width="161" height="14" rx="3" fill="#2f81f7"/>
+  <text x="269" y="92" fill="#888">128 commits (12.8%)</text>
   <text x="0" y="122" fill="#888">Rust</text>
   <rect x="100" y="110" width="49" height="14" rx="3" fill="#2f81f7"/>
   <text x="157" y="122" fill="#888">39 commits (3.9%)</text>
