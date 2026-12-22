@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="200" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">
   <text x="0" y="22" font-size="16" font-weight="700" fill="#2f81f7">Top commit languages</text>
-  <text x="0" y="62" fill="#888">Java</text>
+  <text x="0" y="62" fill="#888">Shell</text>
   <rect x="100" y="50" width="180" height="14" rx="3" fill="#2f81f7"/>
-  <text x="288" y="62" fill="#888">143 commits (14.3%)</text>
-  <text x="0" y="92" fill="#888">Shell</text>
-  <rect x="100" y="80" width="161" height="14" rx="3" fill="#2f81f7"/>
-  <text x="269" y="92" fill="#888">128 commits (12.8%)</text>
-  <text x="0" y="122" fill="#888">Rust</text>
-  <rect x="100" y="110" width="49" height="14" rx="3" fill="#2f81f7"/>
-  <text x="157" y="122" fill="#888">39 commits (3.9%)</text>
-  <text x="0" y="152" fill="#888">HTML</text>
-  <rect x="100" y="140" width="35" height="14" rx="3" fill="#2f81f7"/>
-  <text x="143" y="152" fill="#888">28 commits (2.8%)</text>
+  <text x="288" y="62" fill="#888">117 commits (55.2%)</text>
+  <text x="0" y="92" fill="#888">CSS</text>
+  <rect x="100" y="80" width="29" height="14" rx="3" fill="#2f81f7"/>
+  <text x="137" y="92" fill="#888">19 commits (9.0%)</text>
+  <text x="0" y="122" fill="#888">Fish</text>
+  <rect x="100" y="110" width="20" height="14" rx="3" fill="#2f81f7"/>
+  <text x="128" y="122" fill="#888">13 commits (6.1%)</text>
+  <text x="0" y="152" fill="#888">JavaScript</text>
+  <rect x="100" y="140" width="17" height="14" rx="3" fill="#2f81f7"/>
+  <text x="125" y="152" fill="#888">11 commits (5.2%)</text>
   <text x="0" y="182" fill="#888">Python</text>
-  <rect x="100" y="170" width="34" height="14" rx="3" fill="#2f81f7"/>
-  <text x="142" y="182" fill="#888">27 commits (2.7%)</text>
+  <rect x="100" y="170" width="14" height="14" rx="3" fill="#2f81f7"/>
+  <text x="122" y="182" fill="#888">9 commits (4.2%)</text>
 </svg>
