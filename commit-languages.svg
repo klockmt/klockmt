@@ -2,17 +2,17 @@
   <text x="0" y="22" font-size="16" font-weight="700" fill="#2f81f7">Top commit languages</text>
   <text x="0" y="62" fill="#888">Shell</text>
   <rect x="100" y="50" width="180" height="14" rx="3" fill="#2f81f7"/>
-  <text x="288" y="62" fill="#888">167 commits (16.7%)</text>
+  <text x="288" y="62" fill="#888">310 commits (31.0%)</text>
   <text x="0" y="92" fill="#888">Java</text>
-  <rect x="100" y="80" width="154" height="14" rx="3" fill="#2f81f7"/>
-  <text x="262" y="92" fill="#888">143 commits (14.3%)</text>
+  <rect x="100" y="80" width="83" height="14" rx="3" fill="#2f81f7"/>
+  <text x="191" y="92" fill="#888">143 commits (14.3%)</text>
   <text x="0" y="122" fill="#888">Rust</text>
-  <rect x="100" y="110" width="66" height="14" rx="3" fill="#2f81f7"/>
-  <text x="174" y="122" fill="#888">61 commits (6.1%)</text>
-  <text x="0" y="152" fill="#888">Python</text>
-  <rect x="100" y="140" width="29" height="14" rx="3" fill="#2f81f7"/>
-  <text x="137" y="152" fill="#888">27 commits (2.7%)</text>
-  <text x="0" y="182" fill="#888">JavaScript</text>
-  <rect x="100" y="170" width="24" height="14" rx="3" fill="#2f81f7"/>
-  <text x="132" y="182" fill="#888">22 commits (2.2%)</text>
+  <rect x="100" y="110" width="35" height="14" rx="3" fill="#2f81f7"/>
+  <text x="143" y="122" fill="#888">60 commits (6.0%)</text>
+  <text x="0" y="152" fill="#888">CSS</text>
+  <rect x="100" y="140" width="22" height="14" rx="3" fill="#2f81f7"/>
+  <text x="130" y="152" fill="#888">38 commits (3.8%)</text>
+  <text x="0" y="182" fill="#888">Python</text>
+  <rect x="100" y="170" width="16" height="14" rx="3" fill="#2f81f7"/>
+  <text x="124" y="182" fill="#888">28 commits (2.8%)</text>
 </svg>
